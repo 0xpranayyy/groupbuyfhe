@@ -1,0 +1,26 @@
+# Root
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# Dependencies / build
+node_modules/
+dist/
+build/
+.next/
+.vercel/
+*.tsbuildinfo
+
+# Hardhat
+contracts/artifacts/
+contracts/cache/
+contracts/typechain-types/
+contracts/coverage/
+
+# Local secrets / keys — never commit
+**/PRIVATE_KEY*
+**/*.pem
+
+.claude/

@@ -1,0 +1,33 @@
+{
+  "name": "stackup-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "compile": "hardhat compile",
+    "sync:abi": "node scripts/sync-abi.mjs",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "bench:gas": "hardhat run scripts/gas-benchmark.ts",
+    "bench:live-gas": "hardhat run scripts/live-multi-bidder-gas.ts --network arbitrumSepolia",
+    "test:live": "hardhat run scripts/live-e2e-test.ts --network arbitrumSepolia",
+    "deploy:localhost": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:arbitrum-sepolia": "hardhat run scripts/deploy.ts --network arbitrumSepolia"
+  },
+  "devDependencies": {
+    "@cofhe/hardhat-plugin": "0.6.1",
+    "@fhenixprotocol/cofhe-contracts": "0.1.4",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "@types/chai": "^4.3.16",
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.14.0",
+    "chai": "^4.5.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.0",
+    "hardhat": "^2.22.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.0"
+  }
+}
